@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Wrangler build artifacts & cache
+.wrangler/
+*.tsbuildinfo
+
+# Cloudflare config (contains sensitive KV ID)
+wrangler.toml
+
+# App config (contains credentials & tokens - NEVER commit this!)
+config.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.*
