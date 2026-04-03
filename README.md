@@ -57,12 +57,20 @@ Setelah Menu [3] selesai, Worker Anda **langsung aktif** dan terkonfigurasi penu
 
 ---
 
-## ⚙️ Pengaturan Tambahan (In-App)
+## ⚙️ Pengaturan & Konfigurasi
 
-Setelah deploy, semua konfigurasi dapat diubah sewaktu-waktu dari dalam Aplikasi:
+### 1. Konfigurasi Awal (via CLI)
+Saat Anda menjalankan `node setup.js` dan memilih **Menu [3]**, Anda akan diminta memasukkan:
+- **Admin Username & Password**: Untuk mengamankan Dashboard Anda.
+- **Telegram Bot Token & Chat ID**: Untuk menerima notifikasi instan.
+
+Semua data ini akan **langsung disimpan ke Cloudflare KV** secara aman dan otomatis oleh skrip.
+
+### 2. Update Pengaturan (via Dashboard)
+Setelah deploy, Anda dapat mengubah konfigurasi kapan saja:
 1. Buka URL Worker Anda → Login
-2. Masuk ke **Settings**
-3. Ubah Telegram Bot Token, Chat ID, Username/Password Admin sesuka hati
+2. Masuk ke menu **Settings** (ikon gerigi)
+3. Update Token Telegram, Chat ID, atau kredensial Admin, lalu klik **Save**.
 
 ---
 
